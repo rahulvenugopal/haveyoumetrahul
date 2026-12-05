@@ -221,7 +221,7 @@ Thank you for considering me as a potential mentor. I look forward to the
 possibility of exploring the mysteries of consciousness with you!
 
 ### What will I work on with you?
-Slots are full until January 2027
+Slots are full until July 2027
 
 ### Formalities of the internship
 Internship application can be found [here](https://training.nimhans.ac.in/Training/index.jsp).

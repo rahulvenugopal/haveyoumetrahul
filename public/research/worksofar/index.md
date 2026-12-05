@@ -160,28 +160,36 @@ seizure prediction.
 
 ### What's happening now?
 
-a) Phase 1 of predicting brain age index (chronological age minus brain age) from
+1) Phase 1 of predicting brain age index (chronological age minus brain age) from
 EEG is completed. Siddharth and Deepshik were heading this work and we publsihed
 the [preprint](https://www.biorxiv.org/content/10.64898/2026.08.04.742735v1).
 Srinivasan would extend this work to predict cognitive scores from EEG
-(December 2026 on wards)
+(Jan 2027 on wards)
 
-b) Srinivasan and Aparna troubleshooted and ported `Sense of Agency` paradigms
+2) Deepshik and Siddharth chartered another cool work on `Self-Supervised ECG 
+pretraining under data and model constraints` presented and [published](https://www.researchgate.net/publication/418850646_Self-Supervised_ECG_Pretraining_Under_Data_and_Model_Constraints) at IEEE Signal Processing in Medicine and Biology Symposium, Pennsylvania, USA
+
+3) Srinivasan and Aparna troubleshooted and ported `Sense of Agency` paradigms
 to Python and integrated the timing markers with the LiveAmp EEG setup.
 
-c) By understanding how the brain responds to the heart's rhythmic signals,
+4) By understanding how the brain responds to the heart's rhythmic signals,
 we can unlock new insights into interoception, cognitive load, and consciousness.
-Does the Heart Race with the Mind when we do a tough mental task? The brain doesn't
-stop listening to the heart when we fall asleep. How do sleep stages modulate
-these HEPs? Can we track meditative depth with HEPs? What is being captured by HEPs?
+How do sleep stages modulate these HEPs?
+Can we track meditative depth with HEPs? What is being captured by HEPs?
 Lot more in this direction. We did a short literature survey (Manasa and Chinmayi) on this 
 and just started looking at HEP in various states (sleep. meditation) across varying
-heart rates as well.
+heart rates as well. Gargi is looking at HEP across sleep stages and checking if heart rate
+changes can change HEPs?
 
-d) This [work](https://www.biorxiv.org/content/10.64898/2026.08.07.743470v1) is cool
+5) This [work](https://www.biorxiv.org/content/10.64898/2026.08.07.743470v1) is cool
 and working on a side project to study brain criticality measures from our larger EEG database 
-from expert meditators across four traditions. Delna has picked this up.
+from expert meditators across four traditions. Delna has picked this up. Delna and Abhishek
+are applying brain criticality, complexity and manifold frameworks to `Psiconnect` dataset.
 
-e) Some cool eye tracking experiments are on their way in December, 2026.
+6) Priyanka and Srijani have started `No Report` eye tracking experiments on `Necker Cube`.
 
-2027 onwards, the whole work will point towards "Sense of Self"
+7) With Nishal from Neurology, we are asking if Neurorehabilitation(BCI based) sessions 
+can be improved by a boosted session with HD-tACS. Motor Imagery based protocols in 
+people with Stroke.
+
+2027 on wards, the research works would have more on "Sense of Self"
