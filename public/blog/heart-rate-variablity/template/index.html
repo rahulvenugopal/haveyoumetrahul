@@ -5,7 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="robots" content="noodp" />
         <title>Do HRV right - Know Thyself</title><meta name="Description" content="Hugo theme - LoveIt"><meta property="og:title" content="Do HRV right" />
-<meta property="og:description" content="ECG Time Series Variability Analysis Engineering and Medicine by Cornforth, David Jelinek, Herbert Franz Khandoker, Ahsan Habib, 2018 Considerations in the assessment of heart rate variability in biobehavioral research Simple HRV analysis pipeline and documentation from Neurokit2 Water intake increases HRV in a dose dependent manner Water consumption as a source of error in the measurement of heart rate variability Caffeine intake, some medications, alcohol consumption, time of day, exercise, food inatake, water intake and bladder filling influence HRV" />
+<meta property="og:description" content="ECG Time Series Variability Analysis Engineering and Medicine by Cornforth, David Jelinek, Herbert Franz Khandoker, Ahsan Habib, 2018 Considerations in the assessment of heart rate variability in biobehavioral research Simple HRV analysis pipeline and documentation from Neurokit2 Water intake increases HRV in a dose-dependent manner Water consumption as a source of error in the measurement of heart rate variability Caffeine intake, some medications, alcohol consumption, time of day, exercise, food intake, water intake and bladder filling influence HRV" />
 <meta property="og:type" content="article" />
 <meta property="og:url" content="https://rahulvenugopal.github.io/haveyoumetrahul/blog/heart-rate-variablity/template/" /><meta property="og:image" content="https://rahulvenugopal.github.io/haveyoumetrahul/47"/><meta property="article:section" content="blog" />
 <meta property="article:published_time" content="2023-01-05T21:57:40+08:00" />
@@ -14,7 +14,7 @@
 <meta name="twitter:image" content="https://rahulvenugopal.github.io/haveyoumetrahul/47"/>
 
 <meta name="twitter:title" content="Do HRV right"/>
-<meta name="twitter:description" content="ECG Time Series Variability Analysis Engineering and Medicine by Cornforth, David Jelinek, Herbert Franz Khandoker, Ahsan Habib, 2018 Considerations in the assessment of heart rate variability in biobehavioral research Simple HRV analysis pipeline and documentation from Neurokit2 Water intake increases HRV in a dose dependent manner Water consumption as a source of error in the measurement of heart rate variability Caffeine intake, some medications, alcohol consumption, time of day, exercise, food inatake, water intake and bladder filling influence HRV"/>
+<meta name="twitter:description" content="ECG Time Series Variability Analysis Engineering and Medicine by Cornforth, David Jelinek, Herbert Franz Khandoker, Ahsan Habib, 2018 Considerations in the assessment of heart rate variability in biobehavioral research Simple HRV analysis pipeline and documentation from Neurokit2 Water intake increases HRV in a dose-dependent manner Water consumption as a source of error in the measurement of heart rate variability Caffeine intake, some medications, alcohol consumption, time of day, exercise, food intake, water intake and bladder filling influence HRV"/>
 <meta name="application-name" content="LoveIt">
 <meta name="apple-mobile-web-app-title" content="LoveIt"><meta name="theme-color" content="#ffffff"><meta name="msapplication-TileColor" content="#da532c"><link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
         <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -29,7 +29,7 @@
         "mainEntityOfPage": {
             "@type": "WebPage",
             "@id": "https:\/\/rahulvenugopal.github.io\/haveyoumetrahul\/blog\/heart-rate-variablity\/template\/"
-        },"image": ["https:\/\/rahulvenugopal.github.io\/images\/Apple-Devices-Preview.png"],"genre": "blog","wordcount":  586 ,
+        },"image": ["https:\/\/rahulvenugopal.github.io\/images\/Apple-Devices-Preview.png"],"genre": "blog","wordcount":  587 ,
         "url": "https:\/\/rahulvenugopal.github.io\/haveyoumetrahul\/blog\/heart-rate-variablity\/template\/","datePublished": "2023-01-05T21:57:40+08:00","dateModified": "2025-03-28T07:27:11+05:30","license": "This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.","publisher": {
             "@type": "Organization",
             "name": "xxxx","logo": {
@@ -109,8 +109,8 @@
 <li><a href="https://github.com/rahulvenugopal/HRV_adventures" target="_blank" rel="noopener noreffer ">Simple HRV analysis pipeline and documentation from Neurokit2</a></li>
 </ol>
 <blockquote>
-<p>Water intake increases HRV in a dose dependent manner <a href="https://osf.io/83exy/" target="_blank" rel="noopener noreffer ">Water consumption as a source of error in the measurement of heart rate variability</a>
-Caffeine intake, some medications, alcohol consumption, time of day, exercise, food inatake, water intake and bladder filling influence HRV</p>
+<p>Water intake increases HRV in a dose-dependent manner <a href="https://osf.io/83exy/" target="_blank" rel="noopener noreffer ">Water consumption as a source of error in the measurement of heart rate variability</a>
+Caffeine intake, some medications, alcohol consumption, time of day, exercise, food intake, water intake and bladder filling influence HRV</p>
 </blockquote>
 <ol start="4">
 <li><a href="https://pubmed.ncbi.nlm.nih.gov/27914167/" target="_blank" rel="noopener noreffer ">Statistical considerations for reporting and planning heart rate variability case-control studies</a></li>
@@ -121,21 +121,21 @@ Caffeine intake, some medications, alcohol consumption, time of day, exercise, f
             <i class="icon fas fa-pencil-alt fa-fw" aria-hidden="true"></i>Note<i class="details-icon fas fa-angle-right fa-fw" aria-hidden="true"></i>
         </div>
         <div class="details-content">
-            <div class="admonition-content">So, I collected ECG data using lead I and Neurokit2 failed to pickup the R peaks correctly and ended up picking up S! Deep diving to know why</div>
+            <div class="admonition-content">So, I collected ECG data using lead I and Neurokit2 failed to pick up the R peaks correctly and ended up picking up S! Deep diving to know why</div>
         </div>
     </div>
 <p>Let us look at what happens to the ECG data once it enters the pipeline.</p>
 <h4 id="stop-1-ecg_clean">Stop 1: <code>ecg_clean</code></h4>
 <ul>
 <li>Default method to clean ECG is <code>neurokit</code></li>
-<li>Check for any <code>nan</code> in the data and returns missing datapoints</li>
-<li>If there are gaps, they are filled with last available value (forward filling method)</li>
-<li>There is a high pass filter set at <code>0.5</code> Hz butterworth filter (order = 5), followed by a powerline filtering (By default, <code>powerline = 50</code>)</li>
+<li>Checks for any <code>nan</code> in the data and returns missing datapoints</li>
+<li>If there are gaps, they are filled with the last available value (forward filling method)</li>
+<li>There is a high-pass Butterworth filter set at <code>0.5</code> Hz (order = 5), followed by powerline filtering (by default, <code>powerline = 50</code>)</li>
 </ul>
 <h4 id="stop-2-ecg_peaks">Stop 2: <code>ecg_peaks</code></h4>
 <ul>
 <li>Default method to identify peaks is <code>neurokit</code></li>
-<li>QRS complexes are detected based on the steepness of the absolute gradient of the ECG signal. Subsequently, R-peaks are detected as local maxima in the QRS complexes. Refer this <a href="https://joss.theoj.org/papers/10.21105/joss.02621" target="_blank" rel="noopener noreffer ">paper</a> for details</li>
+<li>QRS complexes are detected based on the steepness of the absolute gradient of the ECG signal. Subsequently, R-peaks are detected as local maxima in the QRS complexes. Refer to this <a href="https://joss.theoj.org/papers/10.21105/joss.02621" target="_blank" rel="noopener noreffer ">paper</a> for details</li>
 </ul>
 <h4 id="in-short">In short</h4>
 <ol>
@@ -146,19 +146,19 @@ Caffeine intake, some medications, alcohol consumption, time of day, exercise, f
 <figure><img src="2%20Gradient.png"/>
 </figure>
 
-Take absolute values of gradient so that we don&rsquo;t miss out negative going waves
+Take absolute values of gradient so that we don&rsquo;t miss negative-going waves
 <figure><img src="3%20Abs%20Gradient.png"/>
 </figure>
 </li>
-<li>Smooth the absolute gradient to reduce noise using one tenth of a second long <code>boxcar</code> kernel
+<li>Smooth the absolute gradient to reduce noise using a one-tenth of a second long <code>boxcar</code> kernel
 <figure><img src="4%20Smooth%20grad.png"/>
 </figure>
 
-One more level of smoothing using 75 percent of a second long kernel. This would be ultra smooth
+One more level of smoothing using a 75 percent of a second long kernel. This would be ultra smooth
 <figure><img src="5%20avggrad.png"/>
 </figure>
-
-3.Set a dynamic threshold to identify QRS complexes using the double smooth signal. The threshold is set at 1.5 times the smooth curve optimised for finding peaks
+</li>
+<li>Set a dynamic threshold to identify QRS complexes using the double-smoothed signal. The threshold is set at 1.5 times the smooth curve optimised for finding peaks
 <figure><img src="6%20DynamicThreshold.png"/>
 </figure>
 </li>
@@ -177,7 +177,7 @@ The values are set at one third of a second</li>
 <p>This is really critical for R peak detection. If our ECG waveform is flipped (R peaks pointing down), the algorithm would pick the S peak (falling end of R) instead of the peak! See the final comparisons</p>
 </blockquote>
 <ol start="7">
-<li>Apply a refractory period to prevent false detections. Once a peak is detected for identified <code>QRS</code> complex, it compares its proximity to previously identified peak of previous <code>QRS</code> complex. If it is within one third of a second, the current peak is dropped. More like a refractory period idea implemeneted</li>
+<li>Apply a refractory period to prevent false detections. Once a peak is detected for an identified <code>QRS</code> complex, it compares its proximity to the previously identified peak of the previous <code>QRS</code> complex. If it is within one third of a second, the current peak is dropped. More like a refractory period idea implemented.</li>
 <li>See the identified peaks
 <figure><img src="10%20Overlay%20identified%20R%20peak.png"/>
 </figure>
@@ -200,7 +200,7 @@ R peaks pointing down
 <li>The whole interval gets shifted</li>
 <li>The numbers above red dots in panel 1 are the locations of R peak detections</li>
 <li>The algorithm becomes an S peak detector</li>
-<li>Should we be worries? YES offcourse</li>
+<li>Should we be worried? YES, of course!</li>
 <li>The RR interval remains more or less similar in both the scenarios</li>
 </ul>
 <p><strong>Positive:</strong> 664, 680, 723, 732, 711, 707, 737, 738, 734, 713, 726, 752, 718</p>

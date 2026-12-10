@@ -23,5 +23,5 @@ weight: 1
 8. [PCA vs. ICA: Difference?](https://techwithtech.com/pca-vs-ica/)
 9. [What is PCA, KPCA and ICA used for?](https://www.kaggle.com/discussions/questions-and-answers/187133)
 10. [Diving Deeper into Dimension Reduction with Independent Components Analysis (ICA)](https://blog.paperspace.com/dimension-reduction-with-independent-components-analysis/)
-11 [Intuitive explanation of how UMAP works, compared to t-SNE](https://stats.stackexchange.com/questions/402668/intuitive-explanation-of-how-umap-works-compared-to-t-sne)
+11. [Intuitive explanation of how UMAP works, compared to t-SNE](https://stats.stackexchange.com/questions/402668/intuitive-explanation-of-how-umap-works-compared-to-t-sne)
 12. [Notes for t-SNE paper](https://gist.github.com/shagunsodhani/2153e01d026712ac94a2b4928a2dbf3e)

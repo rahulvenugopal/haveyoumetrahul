@@ -22,7 +22,7 @@ weight: 3
 - [Andrew J Arnold](https://www.andyjarnold.com/research): Social psychology
 - [Bartosz Ciechanowski](https://ciechanow.ski/archives/): In depth, very visual explanations about complex stuff
 - [Benedikt V Ehinger](https://benediktehinger.de/blog/science/):
-- [Bret Victor](http://worrydream.com/): One of the best website ever and design guru
+- [Bret Victor](http://worrydream.com/): One of the best websites ever and a design guru
 - [Calvin C Newport](https://calnewport.com/): 
 - [Captain Nemo](https://captnemo.in/archive.html): Tech and lots of tech
 - [Cédric Scherer](https://www.cedricscherer.com/): Dataviz guru
@@ -43,7 +43,7 @@ weight: 3
 - [Indrajeet Patil](https://sites.google.com/site/indrajeetspatilmorality/):
 - [Irena Arslanova](https://www.irena-arslanova.com/):
 - [Irene Vigue Guix](https://irenevigueguix.wordpress.com/)
-- [Jaseem Abid](https://blog.jabid.in/): Start with "What did I do at Recurse Center?""
+- [Jaseem Abid](https://blog.jabid.in/): Start with "What did I do at Recurse Center?"
 - [Mark Humphries](https://medium.com/@drmdhumphries):
 - [Mattan S Ben Shachar](https://home.msbstats.info/): 
 - [Maxine T Sherman](https://maxinetsherman.weebly.com/):
@@ -66,7 +66,4 @@ weight: 3
 - [Vishwesha Guttal](https://teelabiisc.wordpress.com/):
 - [Wolfgang Viechtbauer](https://www.wvbauer.com/doku.php/home): metafor package professor. Teaches stats 
 - [Yury Zablotski](https://yury-zablotski.netlify.app/):
-
-
-- []():
 

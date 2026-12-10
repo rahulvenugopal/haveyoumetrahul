@@ -14,9 +14,9 @@ This is a collection of threads that would be valuable for anyone interested in 
 - I also worry that some people may take it as a reason/excuse to dismiss IIT without figuring out what they think of it themselves, which would also be a shame. IIT is a bit bonkers, but it is a brave attempt to say something genuinely new
 -  There's also room for many ideas under the IIT remit like *weak IIT*, which avoids many of the problems attending strong IIT, while making different (though weaker) claims. Read [The strength of weak integrated information theory](https://www.sciencedirect.com/science/article/pii/S1364661322000924)
 -  FWIW here's my take on the @ArcCogitate adversarial collaboration between IIT and GNW, in [Nautilus magazine](https://nautil.us/finding-the-neural-correlates-to-consciousness-is-still-a-good-bet-352054/). Progress is being made, even though core claims are not tested
-- One example is that the distinction between inactive and inactivated neurons can make a difference to consciouness. A striking, hard to test, prediction.  (Also, IIT is not a computational theory in the sense that Searle argues against)
+- One example is that the distinction between inactive and inactivated neurons can make a difference to consciousness. A striking, hard to test, prediction.  (Also, IIT is not a computational theory in the sense that Searle argues against)
 
-#### Hakwan lau
+#### Hakwan Lau
 - but Anil, if all u want is for ppl to think for themselves, why does *your* opinion here matter? of coz expert opinion in the public matters. this is what our statement is about, as stated: to rectify the untruthful promotion. it was not meant to be a review of scientific debate
 
 
@@ -49,7 +49,7 @@ This is a collection of threads that would be valuable for anyone interested in 
 - 4/n The core of the scientific method is about hypothesis testing. Theory testing comes after well sustained, broadly accepted evidence. We're far from that, for all theories of consciousness
 - 5/n Yet, that letter is unnecessary. It's like a shame wall. Even worse, it contributes to undermining the huge efforts of the ongoing adversarial collaborations
 
-#### Ryoto Kanai
+#### Ryota Kanai
 - Setting aside the debate on whether it's justifiable to call IIT pseudoscience, I noticed a growing polarization within the consciousness research community over the past decade or so, largely following the introduction of IIT.  
 - IIT enthusiasts may have acted as though traditional cognitive neuroscience approaches were outdated or irrelevant. Conversely, many engaged in empirical consciousness research might see IIT as making audacious claims rooted in ostentatious mathematical jargon.  
 - Since my interests encompass both realms, I still believe that there are many productive ways to combine the different approaches. Previous work on making some versions of integrated information computable for simple systems is one such example (i.e. Weak IIT). I have been also applying conceptual aspects of IIT to develop empirical research projects.  
@@ -58,7 +58,7 @@ This is a collection of threads that would be valuable for anyone interested in 
 
 #### Other resources
 - [The Blind Spot: Why science cannot ignore human experience](https://www.penguinrandomhouse.com/books/739505/the-blind-spot-by-adam-frank-marcelo-gleiser-and-evan-thompson/9780262048804)
-- [ In search of lost time: Integrated information theory needs constraints from temporal phenomenology](https://philosophymindscience.org/index.php/phimisci/article/view/9438)
+- [In search of lost time: Integrated information theory needs constraints from temporal phenomenology](https://philosophymindscience.org/index.php/phimisci/article/view/9438)
 - [Birch and Mørch on the Science of Consciousness](https://philosophyofbrains.com/category/consciousness/birch-and-morch-on-the-science-of-consciousness)
 - [On axioms, inversions, and the integrated information of phenomenal existence](https://www.consciousnessrealist.com/guest/axioms)
 - [IIT vs. GNWT and the meaning of evidence in consciousness science](https://elusiveself.wordpress.com/2023/09/09/iit-vs-gnwt-and-the-meaning-of-evidence-in-consciousness-science/)

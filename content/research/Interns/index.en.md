@@ -19,9 +19,9 @@ but also survived my `Jack of all, Master of None` approach to supervision -
 a path that involves a heavy dose of rigorous discussion and the occasional
 hour-long tangential journey through science, life, and stories.
 
-You should reach out and talk to my mentees to get a first person perspective of
-my mentoring style, plus and minus. I think, I am doing awesome (but that's my 
-1-PP, cross check with 3-PP)
+You should reach out and talk to my mentees to get a first-person perspective of
+my mentoring style, pluses and minuses. I think I am doing awesome (but that's my 
+1-PP; cross-check with 3-PP).
 
 
 <img src="sriya.jpg" style="float: left; height: 100px; border-radius: 50%; margin-right: 20px; margin-bottom: 10px;">
@@ -29,7 +29,7 @@ my mentoring style, plus and minus. I think, I am doing awesome (but that's my
 ##### [Sriya Veerapaneni](https://www.linkedin.com/in/sriyav) `2021` PhD candidate at UT Southwestern Medical Center, US `(1st Intern at CCS)` `Omnivisor`
 
 Sriya obtained her integrated bachelor’s and master’s degree in Biological
-Sciences from the IIT, Madras. 
+Sciences from IIT Madras. 
 
 For my undergraduate studies, I majored in Biological Sciences at IIT Madras.
 Through coursework and research projects at IIT Madras and CCS at NIMHANS,
@@ -38,9 +38,9 @@ I currently work on projects that integrate computer vision and tissue image
 analysis to study pathology in rectal cancer.
 
 *Sriya explored aperiodic components of EEG from Vipassana meditators and
-created computationaly efficient batch pipeline for the same during her time at
+created a computationally efficient batch pipeline for the same during her time at
 CCS. She also worked on the automation of slow wave extraction from EEG data
-using YASA module.*
+using the YASA module.*
 
 ---
 
@@ -50,8 +50,8 @@ using YASA module.*
 
 CS, ML
 
-*Sruthi setup gamified neurofeedback paradigm based on frontal
-midline theta, EEG based neuromodulation, ML for neurotech*
+*Sruthi set up a gamified neurofeedback paradigm based on frontal
+midline theta, EEG-based neuromodulation, ML for neurotech.*
 
 <div style="clear: both;"></div>
 
@@ -59,24 +59,24 @@ midline theta, EEG based neuromodulation, ML for neurotech*
 
 <img src="kankana.jpg" style="float: left; height: 100px; border-radius: 50%; margin-right: 20px; margin-bottom: 10px;">
 
-##### [Kankana Bhowmick ]() `2022` BS-MS IISER Mohali `Omnivisor`
+##### [Kankana Bhowmick]() `2022` BS-MS IISER Mohali `Omnivisor`
 
 I graduated from IISER Mohali with a BS-MS degree in biological sciences.
 Although I had no initial experience in coding or data sciences,
 I found my passion in physiological data analysis of various kinds through my
 internship at CCS. I have also gone on to work on heart data (HRV) synchrony
 analysis for my Master's thesis at Universität Konstanz in collaboration with
-Max Planck Institute of Animal Behaviour. I worked as Research
-assistant at IIT Jodhpur, Cognitive Engineering Lab under Dr. Dipanjan Roy.
+Max Planck Institute of Animal Behaviour. I worked as a Research
+Assistant at IIT Jodhpur, Cognitive Engineering Lab under Dr. Dipanjan Roy.
 
 `Rahul is one of the people who made me fall in love with my subject
 for which I'm forever grateful 🙂`
 
 
-*Kankana did a first observership at CCS picking up basics of neurophysiology,
+*Kankana did a first observership at CCS picking up the basics of neurophysiology,
 EEG acquisition and analysis, sleep and polysomnography. She came for a second
 internship where she worked on EEG correlates of Working Memory,
-effects of tACS on working memory performance and learning EEG analysis*
+effects of tACS on working memory performance and learning EEG analysis.*
 
 <div style="clear: both;"></div>
 
@@ -90,8 +90,8 @@ Master's Thesis student at the Centre for Brain Research, IISc
 Nandani was a BS-MS student at IISER Mohali. Her major interests lie in
 Neuroscience, Biochemistry and Molecular Biology. 
 
-*Nandani Investigated aperiodic brain activity in sleep in Vipassana Meditators
-using FOOOF toolbox*
+*Nandani investigated aperiodic brain activity in sleep in Vipassana meditators
+using the FOOOF toolbox.*
 
 ---
 
@@ -99,19 +99,19 @@ using FOOOF toolbox*
 
 ##### [Abin Jacob](https://www.linkedin.com/in/abinjacob) `2023` PhD Scholar at UoL & Founder of CalypsoBCI `Co-mentored with Dr. Arun`
 
-I am interested Interested in Translational Science, Brain-Computer Interfaces
-and Entrepreneurship
+I am interested in Translational Science, Brain-Computer Interfaces
+and Entrepreneurship.
 
-*Abin worked on mental state detection from EEG using wearable devices*
+*Abin worked on mental state detection from EEG using wearable devices.*
 
 ##### [Neetu M](https://www.linkedin.com/in/neetu--m) `2024` Project staff in Dept. of Psychiatry, NIMHANS `Co-mentored with Dr. Arun`
 
 Manipal Institute of Regenerative Medicine, Manipal Academy of Higher Education
-(MAHE), Bengaluru. Neetu has interests in analytics, microstates in EEG and did her
-masters dissertation analysing Schizophrenia dataset.
+(MAHE), Bengaluru. Neetu has interests in analytics and microstates in EEG, and did her
+master's dissertation analysing a Schizophrenia dataset.
 
-*Neetu did her masters dissertation on EEG Microstates, Schizophrenia and
-Polysomnography*
+*Neetu did her master's dissertation on EEG Microstates, Schizophrenia and
+Polysomnography.*
 
 ---
 
@@ -119,11 +119,11 @@ Polysomnography*
 
 ##### [Deepshik Sharma](https://www.linkedin.com/in/deepshiksharma/) `2025` B.Tech CSE `Collaborated with Dr. Arun and Dr. Ravindra`
 
-Deepshik has major interest in maching learning and diving to the bottom of things.
+Deepshik has a major interest in machine learning and diving to the bottom of things.
 
-*Deepshik spent days around Tobii Eyetracker and built Python frameworks
-to run eye tracking experiments with PyGame and generate heatmaps of gaze. He
-teamed up with Siddharth to deepen brain age index project*
+*Deepshik spent days around the Tobii Eyetracker and built Python frameworks
+to run eye-tracking experiments with PyGame and generate heatmaps of gaze. He
+teamed up with Siddharth to deepen the brain age index project.*
 
 <div style="clear: both;"></div>
 
@@ -133,15 +133,15 @@ teamed up with Siddharth to deepen brain age index project*
 
 ##### [Siddharth Rajesh](https://www.linkedin.com/in/siddharth-rajesh-744b811b7/) `2025` BSc Neuroscience & Psychology graduate (Sydney Univ) `Omnivisor`
 
-Siddharth is a partial Engineer and
-switched to Neuroscience and an aspiring Neurophilosopher. While he pursued
-Neuroscience in his bachelors, he see himself as a philosopher at heart. His
+Siddharth started partly in Engineering,
+switched to Neuroscience, and is an aspiring Neurophilosopher. While he pursued
+Neuroscience in his bachelor's, he sees himself as a philosopher at heart. His
 core drive for philosophy and a deeper sense of curiosity comes from his
 pursuit of truth. Truth of the self, the universe, and everything between
 and beyond (if there is one).
 
-*Siddharth is understanding **Brain Age Index** from TUH big dataset and 
-building ML/DL models to better predict brain age from EEG data*
+*Siddharth is understanding **Brain Age Index** from the TUH big dataset and 
+building ML/DL models to better predict brain age from EEG data.*
 
 <div style="clear: both;"></div>
 
@@ -157,7 +157,7 @@ perceive, and make decisions when interacting with technology, and how tools
 like AI can help reveal subtle patterns in behaviour and brain signals.
 
 *Manasa is exploring the Heart-Brain Interactions from EEG data collected during
- working memory paradigm*
+a working memory paradigm.*
 
 <div style="clear: both;"></div>
 
@@ -174,7 +174,7 @@ research and applied experimental design.
 
 *Chinmayi is exploring EEG data preprocessing, event coding, epoching,
 and metadata annotation. She is also reviewing literature on heart-evoked
-potentials and its implications in  brain–body interactions*
+potentials and their implications in brain–body interactions.*
 
 ---
 
@@ -196,9 +196,9 @@ and data analysis to study biological systems.
 
 ##### [Srinivasan R](https://srinivasan12042004-a11y.github.io/My-portfolio/) `2026` MSc Cognitive Sciences University of Hyderabad `Omnivisor`
 
-Srinivasan is an engineering graduate (CS) and pursuing his masters in Cognitive Sciences.
+Srinivasan is an engineering graduate (CS) pursuing his master's in Cognitive Sciences.
 
-*Srinivasan implemented three paradigms in PsychoPy to estimate Sense of Agency and incorporated the same with EEG using LSL framework*
+*Srinivasan implemented three paradigms in PsychoPy to estimate Sense of Agency and incorporated the same with EEG using the LSL framework.*
 
 <div style="clear: both;"></div>
 
@@ -219,8 +219,8 @@ something new to learn and explore. The research, the people, and the welcoming
 environment made it a place I genuinely enjoyed being part of and looked forward 
 to returning to.
 
-*Nahida played Sherlock Holmes and Harry Potter audio books to either ears and
-instructed participants to focus on one and decoded that from EEG*
+*Nahida played Sherlock Holmes and Harry Potter audiobooks to either ear and
+instructed participants to focus on one and decoded that from EEG.*
 
 <div style="clear: both;"></div>
 
@@ -230,7 +230,7 @@ instructed participants to focus on one and decoded that from EEG*
 
 ##### [Delna Kuriyakose](https://www.linkedin.com/in/delna-kuriyakose-5064a5306) `2026` Ph.D. scholar in the Dept of Mathematics at VIT University `Omnivisor`
 
-Delna is wrapping up her Ph.D. scholar in the Department of Mathematics at VIT 
+Delna is wrapping up her Ph.D. in the Department of Mathematics at VIT 
 University with a strong foundation in statistics and mathematics. Her research 
 focuses on computational neuroscience, leveraging explainable AI, deep learning,
 and stochastic modeling for EEG-based biosignal analysis and neurological disorder

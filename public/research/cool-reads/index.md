@@ -37,7 +37,7 @@ which means every experiment risks confirming its own assumptions.
 
 The second roadblock is the *replication gap*: many of the most celebrated findings
 in consciousness science have proven fragile under pre-registered replication,
-a problem that a later adversarial collaboration will confront directly.
+a problem that a later adversarial collaboration would confront directly.
 
 The third, and deepest, is the *hard problem* itself — David Chalmers' famous 
 observation that even a complete physical description of the brain leaves 
@@ -142,7 +142,7 @@ of sensory contact with it.
 ## [Theories of Consciousness](https://www.nature.com/articles/s41583-022-00587-4)
 
 This is the finest contemporary taxonomy of theories of consciousness currently in print.
-Anil Seth author of the popular science book *Being You* and Tim Bayne,
+Anil Seth, author of the popular science book *Being You*, and Tim Bayne,
 a philosopher of mind, survey the theoretical landscape of consciousness 
 science with unusual rigour and even-handedness. 
 The paper identifies and carefully distinguishes four major theoretical families
@@ -151,7 +151,7 @@ Integrated Information Theory (IIT), and Predictive Processing (PP) frameworks
 — mapping their empirical predictions, their philosophical commitments, and the
 specific neural signatures each theory would count as evidence. 
 It also performs the harder task of identifying what would count as 
-evidence *against* each theory: a standard review paper rarely attempts.
+evidence *against* each theory: something a standard review paper rarely attempts.
 
 The taxonomy is illuminating in its distinctions.
 **Higher-Order Theories** hold that a mental state is conscious only when

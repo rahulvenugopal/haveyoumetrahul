@@ -7,7 +7,7 @@
 ### Replicate a famous illustration in R using ggplot
 ![Alt text](https://raw.githubusercontent.com/rahulvenugopal/ReplicateViz/main/Climate%20change%20communication/images/Global%20warming%20replication.png "Global warming's Six Americas")
 ### Replicate another famous illustration in R using ggplot
-![Alt text](https://raw.githubusercontent.com/rahulvenugopal/ReplicateViz/main/Of%20Dicaprio%20and%20data/images/Leo_replicate_viz.png "Leonardo Decaprio's dating story")
+![Alt text](https://raw.githubusercontent.com/rahulvenugopal/ReplicateViz/main/Of%20Dicaprio%20and%20data/images/Leo_replicate_viz.png "Leonardo DiCaprio's dating story")
 ### Custom coloring of title and rainbow cloud plots
 ![Alt text](https://raw.githubusercontent.com/rahulvenugopal/Viz_Others/master/Box_point_violin_histo/Perceived_stress.jpeg "Raincloud plots")
 ### Count number at the end of the bar and horizontal flip for more space
@@ -31,7 +31,7 @@
 ### Save cetaceans
 ![Alt text](https://raw.githubusercontent.com/rahulvenugopal/save_cetaceans/main/images/cetacean.jpeg "Circular barplot with texts")
 ### Lollipops and medians
-![Alt text](https://raw.githubusercontent.com/rahulvenugopal/Harry-Potter-Book-Analysis/main/images/HowBigisHP.png "Harry potter books word count viz")
+![Alt text](https://raw.githubusercontent.com/rahulvenugopal/Harry-Potter-Book-Analysis/main/images/HowBigisHP.png "Harry Potter books word count viz")
 ### Word cloud
 ![Alt text](https://raw.githubusercontent.com/rahulvenugopal/Harry-Potter-Book-Analysis/main/images/gridplot/HP_Grid.jpg "Custom clouds")
 ### Consistency in batting

@@ -28,24 +28,24 @@ or triggering sudden state transitions (saddle-node/fold).
 
 ### 2.1 The Pendulum on Our Desk
 
-Imagine a desk pendulum — the kind with a steel ball on a string. Pull it to one side, let go. It swings back and forth, gradually slowing down because of air resistance. That pendulum is a **dynamical system** a thing whose *state* changes over time according to some rule.
+Imagine a desk pendulum — the kind with a steel ball on a string. Pull it to one side, let go. It swings back and forth, gradually slowing down because of air resistance. That pendulum is a **dynamical system** — a thing whose *state* changes over time according to some rule.
 
-- **State** the position and velocity of the ball at any instant.
-- **Rule** gravity pulls it back toward the centre; friction bleeds away energy.
+- **State:** the position and velocity of the ball at any instant.
+- **Rule:** gravity pulls it back toward the centre; friction bleeds away energy.
 
 If we know the state right now, and we know the rule, we can (in principle) predict the state one second from now. That's what "dynamical" means — there is a law of motion, and the system obeys it.
 
 ### 2.2 The Brain as a Dynamical System
 
-Our brain is also a dynamical system, just a horrifyingly complicated one. The "state" is the pattern of membrane potentials, synaptic conductances, and neurotransmitter concentrations across ~86 billion neurons (timebeing let's ignore glia and other such things inside the cranial vault). The "rules" are ion-channel biophysics, synaptic transmission, network connectivity, and so on.
+Our brain is also a dynamical system, just a horrifyingly complicated one. The "state" is the pattern of membrane potentials, synaptic conductances, and neurotransmitter concentrations across ~86 billion neurons (for the time being, let's ignore glia and other such things inside the cranial vault). The "rules" are ion-channel biophysics, synaptic transmission, network connectivity, and so on.
 
 We never observe the full state. EEG gives us a *shadow* of it — a low-dimensional, spatially smeared, temporally filtered projection. But the shadow still carries information about what kind of dynamical system cast it. That's the key insight that makes everything below worthwhile.
 
-### 2.3 State Space A Map of All Possibilities
+### 2.3 State Space: A Map of All Possibilities
 
 If there is one concept in dynamical systems that routinely trips up neuroscientists, it is **state space** (also called **phase space**). Let's demystify it completely.
 
-#### 2.3.1 Crucial Mental Shift State Space Is NOT Physical Space!
+#### 2.3.1 Crucial Mental Shift: State Space Is NOT Physical Space!
 
 When neuroscientists hear the word "space," we naturally visualize 3D anatomical coordinates inside the head:
 - *"The hippocampus is at (x = -24, y = -18, z = -16) mm in MNI space."*
@@ -518,7 +518,7 @@ Scale-free dynamics in EEG, then, are a potential *signature* of a brain operati
 
 We want to measure scale-free temporal correlations in EEG. Why not just compute the autocorrelation function? Because EEG signals are **non-stationary** — their statistical properties drift over time. Classical autocorrelation assumes stationarity and gives misleading results when that assumption is violated.
 
-DFA was invented precisely to handle this ([Peng et al., 1995](#ref-3)). It is *robust to non-stationarities* like slow trends, and gradual changes in arousal.
+DFA was invented precisely to handle this ([Peng et al., 1995](#ref-3)). It is *robust to non-stationarities* like slow trends and gradual changes in arousal.
 
 ### 6.2 How DFA Works — Step by Step
 
@@ -526,7 +526,7 @@ Let's walk through it with an everyday analogy first, then in EEG terms.
 
 **Analogy: The Wandering Dog**
 
-Imagine walking a dog along a beach. The dog wanders left and right relative to our straight path. We want to know: does the dog have a "memory" — does a left-ward wander make further left-ward wandering more likely? Or is the dog a random walker, each step independent?
+Imagine walking a dog along a beach. The dog wanders left and right relative to our straight path. We want to know: does the dog have a "memory" — does a leftward wander make further leftward wandering more likely? Or is the dog a random walker, each step independent?
 
 Here's how DFA answers this:
 
@@ -860,7 +860,7 @@ In neurodevelopmental and psychiatric conditions, genetic mutations and synaptic
 #### 2. The Danger of Broadband Dilution
 If we only measure a single broadband index, a severe excitation imbalance in thalamocortical alpha circuits will be averaged together with normal frontal theta and parietal beta. The critical biomarker gets washed out in the global average:
 
-$$ \\text{Broadband Average} \\approx \\frac{\\text{fE/I}\\theta(1.0) + \\text{fE/I}\\alpha(1.45) + \\text{fE/I}\\_\\beta(1.0)}{3} \\approx 1.15 \\quad [\\text{Mild / Subclinical?}] $$
+$$ \text{Broadband Average} \approx \frac{\text{fE/I}_{\theta}(1.0) + \text{fE/I}_{\alpha}(1.45) + \text{fE/I}_{\beta}(1.0)}{3} \approx 1.15 \quad [\text{Mild / Subclinical?}] $$
 
 Meanwhile, the patient's alpha circuit is actually suffering massive super-critical runaway ($\text{fE/I} = 1.45$)! Narrowband analysis prevents this clinical camouflage.
 

@@ -29,7 +29,7 @@ weight: 1
 - [resouRces: Database of Resources to Learn & Teach R](https://www.resourcesdatabase.com/)
 - [Learning Statistical Models Through Simulation in R](https://psyteachr.github.io/stat-models-v1/)
 - [QuantDev Methodology](https://quantdev.ssri.psu.edu/tutorials)
-- [ R Bootcamp: Introduction to Multilevel Model and Interactions](https://quantdev.ssri.psu.edu/tutorials/r-bootcamp-introduction-multilevel-model-and-interactions)
+- [R Bootcamp: Introduction to Multilevel Model and Interactions](https://quantdev.ssri.psu.edu/tutorials/r-bootcamp-introduction-multilevel-model-and-interactions)
 - [Hyperscanning Academy](https://www.youtube.com/watch?v=E3z5dcxLMww)
 - [Jamovi Assignments for Introductory Statistics: Instructor Site](https://osf.io/h2at5/)
 - [The open handbook of experience sampling methodology: A step-by-step guide to designing, conducting, and analyzing ESM studies](https://www.kuleuven.be/samenwerking/real/real-book)

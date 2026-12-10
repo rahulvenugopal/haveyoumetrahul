@@ -39,7 +39,7 @@ weight: 1
 {{< /admonition >}}
 
 {{< admonition >}}
-[Harry potter series](https://www.goodreads.com/book/show/10.Harry_Potter_Collection)
+[Harry Potter series](https://www.goodreads.com/book/show/10.Harry_Potter_Collection)
 ![](https://images.squarespace-cdn.com/content/51b3dc8ee4b051b96ceb10de/1511837847153-HVVWCHYQWFYYY0DHUK3G/moss_hogwarts.jpg?format=1500w&content-type=image%2Fjpeg)
 {{< /admonition >}}
 

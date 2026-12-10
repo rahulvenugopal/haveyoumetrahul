@@ -33,7 +33,7 @@ and ask: What kind of system produced this?"/>
         "mainEntityOfPage": {
             "@type": "WebPage",
             "@id": "https:\/\/rahulvenugopal.github.io\/haveyoumetrahul\/blog\/neuroscience\/brain-criticality\/"
-        },"image": ["https:\/\/rahulvenugopal.github.io\/images\/Apple-Devices-Preview.png"],"genre": "blog","wordcount":  14454 ,
+        },"image": ["https:\/\/rahulvenugopal.github.io\/images\/Apple-Devices-Preview.png"],"genre": "blog","wordcount":  14458 ,
         "url": "https:\/\/rahulvenugopal.github.io\/haveyoumetrahul\/blog\/neuroscience\/brain-criticality\/","datePublished": "2026-09-28T20:42:00+05:30","dateModified": "2026-09-30T09:41:48+05:30","license": "This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.","publisher": {
             "@type": "Organization",
             "name": "xxxx","logo": {
@@ -127,18 +127,18 @@ or triggering sudden state transitions (saddle-node/fold).</li>
 <hr>
 <h2 id="2-what-is-a-dynamical-system-we-already-know-one">2. What Is a Dynamical System? (We Already Know One)</h2>
 <h3 id="21-the-pendulum-on-our-desk">2.1 The Pendulum on Our Desk</h3>
-<p>Imagine a desk pendulum — the kind with a steel ball on a string. Pull it to one side, let go. It swings back and forth, gradually slowing down because of air resistance. That pendulum is a <strong>dynamical system</strong> a thing whose <em>state</em> changes over time according to some rule.</p>
+<p>Imagine a desk pendulum — the kind with a steel ball on a string. Pull it to one side, let go. It swings back and forth, gradually slowing down because of air resistance. That pendulum is a <strong>dynamical system</strong> — a thing whose <em>state</em> changes over time according to some rule.</p>
 <ul>
-<li><strong>State</strong> the position and velocity of the ball at any instant.</li>
-<li><strong>Rule</strong> gravity pulls it back toward the centre; friction bleeds away energy.</li>
+<li><strong>State:</strong> the position and velocity of the ball at any instant.</li>
+<li><strong>Rule:</strong> gravity pulls it back toward the centre; friction bleeds away energy.</li>
 </ul>
 <p>If we know the state right now, and we know the rule, we can (in principle) predict the state one second from now. That&rsquo;s what &ldquo;dynamical&rdquo; means — there is a law of motion, and the system obeys it.</p>
 <h3 id="22-the-brain-as-a-dynamical-system">2.2 The Brain as a Dynamical System</h3>
-<p>Our brain is also a dynamical system, just a horrifyingly complicated one. The &ldquo;state&rdquo; is the pattern of membrane potentials, synaptic conductances, and neurotransmitter concentrations across ~86 billion neurons (timebeing let&rsquo;s ignore glia and other such things inside the cranial vault). The &ldquo;rules&rdquo; are ion-channel biophysics, synaptic transmission, network connectivity, and so on.</p>
+<p>Our brain is also a dynamical system, just a horrifyingly complicated one. The &ldquo;state&rdquo; is the pattern of membrane potentials, synaptic conductances, and neurotransmitter concentrations across ~86 billion neurons (for the time being, let&rsquo;s ignore glia and other such things inside the cranial vault). The &ldquo;rules&rdquo; are ion-channel biophysics, synaptic transmission, network connectivity, and so on.</p>
 <p>We never observe the full state. EEG gives us a <em>shadow</em> of it — a low-dimensional, spatially smeared, temporally filtered projection. But the shadow still carries information about what kind of dynamical system cast it. That&rsquo;s the key insight that makes everything below worthwhile.</p>
-<h3 id="23-state-space-a-map-of-all-possibilities">2.3 State Space A Map of All Possibilities</h3>
+<h3 id="23-state-space-a-map-of-all-possibilities">2.3 State Space: A Map of All Possibilities</h3>
 <p>If there is one concept in dynamical systems that routinely trips up neuroscientists, it is <strong>state space</strong> (also called <strong>phase space</strong>). Let&rsquo;s demystify it completely.</p>
-<h4 id="231-crucial-mental-shift-state-space-is-not-physical-space">2.3.1 Crucial Mental Shift State Space Is NOT Physical Space!</h4>
+<h4 id="231-crucial-mental-shift-state-space-is-not-physical-space">2.3.1 Crucial Mental Shift: State Space Is NOT Physical Space!</h4>
 <p>When neuroscientists hear the word &ldquo;space,&rdquo; we naturally visualize 3D anatomical coordinates inside the head:</p>
 <ul>
 <li><em>&ldquo;The hippocampus is at (x = -24, y = -18, z = -16) mm in MNI space.&rdquo;</em></li>
@@ -759,11 +759,11 @@ $$\delta = \lim_{k \to \infty} \frac{\mu_k - \mu_{k-1}}{\mu_{k+1} - \mu_k} \appr
 <h2 id="6-detrended-fluctuation-analysis-dfa-reading-the-fingerprint">6. Detrended Fluctuation Analysis (DFA): Reading the Fingerprint</h2>
 <h3 id="61-the-problem-dfa-solves">6.1 The Problem DFA Solves</h3>
 <p>We want to measure scale-free temporal correlations in EEG. Why not just compute the autocorrelation function? Because EEG signals are <strong>non-stationary</strong> — their statistical properties drift over time. Classical autocorrelation assumes stationarity and gives misleading results when that assumption is violated.</p>
-<p>DFA was invented precisely to handle this (<a href="#ref-3" rel="">Peng et al., 1995</a>). It is <em>robust to non-stationarities</em> like slow trends, and gradual changes in arousal.</p>
+<p>DFA was invented precisely to handle this (<a href="#ref-3" rel="">Peng et al., 1995</a>). It is <em>robust to non-stationarities</em> like slow trends and gradual changes in arousal.</p>
 <h3 id="62-how-dfa-works--step-by-step">6.2 How DFA Works — Step by Step</h3>
 <p>Let&rsquo;s walk through it with an everyday analogy first, then in EEG terms.</p>
 <p><strong>Analogy: The Wandering Dog</strong></p>
-<p>Imagine walking a dog along a beach. The dog wanders left and right relative to our straight path. We want to know: does the dog have a &ldquo;memory&rdquo; — does a left-ward wander make further left-ward wandering more likely? Or is the dog a random walker, each step independent?</p>
+<p>Imagine walking a dog along a beach. The dog wanders left and right relative to our straight path. We want to know: does the dog have a &ldquo;memory&rdquo; — does a leftward wander make further leftward wandering more likely? Or is the dog a random walker, each step independent?</p>
 <p>Here&rsquo;s how DFA answers this:</p>
 <p><strong>Step 1 — Integrate (cumulative sum).</strong>
 Record the dog&rsquo;s sideways displacement at each step. Compute a running total. This &ldquo;integration&rdquo; turns the fluctuations into a random-walk-like profile. (In EEG: subtract the mean from the signal, then compute the cumulative sum.)</p>
@@ -1145,7 +1145,7 @@ Take the amplitude envelope of, say, alpha oscillations. Compute how its varianc
 </ul>
 <h4 id="2-the-danger-of-broadband-dilution">2. The Danger of Broadband Dilution</h4>
 <p>If we only measure a single broadband index, a severe excitation imbalance in thalamocortical alpha circuits will be averaged together with normal frontal theta and parietal beta. The critical biomarker gets washed out in the global average:</p>
-<p>$$ \text{Broadband Average} \approx \frac{\text{fE/I}\theta(1.0) + \text{fE/I}\alpha(1.45) + \text{fE/I}\_\beta(1.0)}{3} \approx 1.15 \quad [\text{Mild / Subclinical?}] $$</p>
+<p>$$ \text{Broadband Average} \approx \frac{\text{fE/I}<em>{\theta}(1.0) + \text{fE/I}</em>{\alpha}(1.45) + \text{fE/I}_{\beta}(1.0)}{3} \approx 1.15 \quad [\text{Mild / Subclinical?}] $$</p>
 <p>Meanwhile, the patient&rsquo;s alpha circuit is actually suffering massive super-critical runaway ($\text{fE/I} = 1.45$)! Narrowband analysis prevents this clinical camouflage.</p>
 <h4 id="3-functional-cognitive-segregation">3. Functional Cognitive Segregation</h4>
 <p>Different frequency bands correspond to distinct cognitive modes:</p>

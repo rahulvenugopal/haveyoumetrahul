@@ -19,7 +19,7 @@ weight: 2
 
 1. [Understanding Relative Risk, Odds Ratio, and Related Terms: As Simple as It Can Get](http://www.psychiatrist.com/JCP/article/Pages/2015/v76n07/v76n0703.aspx)
 2. [Why Odds Ratios Can Be Tricky Statistics: The Case of Finasteride, Dutasteride, and Sexual Dysfunction](https://www.psychiatrist.com/JCP/article/Pages/2018/v79/18f12641.aspx)
-3. [The Numbers Needed to Treat and Harm (NNT, NNH) Statistics: What They Tell Us and What They Do Not ](http://www.psychiatrist.com/JCP/article/Pages/2015/v76n03/v76n0313.aspx)
+3. [The Numbers Needed to Treat and Harm (NNT, NNH) Statistics: What They Tell Us and What They Do Not](http://www.psychiatrist.com/JCP/article/Pages/2015/v76n03/v76n0313.aspx)
 4. [Likelihood of Being Helped or Harmed as a Measure of Clinical Outcomes in Psychopharmacology](http://www.psychiatrist.com/JCP/article/Pages/2017/v78n01/v78n0111.aspx)
 5. [A Primer on Confidence Intervals in Psychopharmacology](http://www.psychiatrist.com/JCP/article/Pages/2015/v76n02/v76n0220.aspx)
 6. [Mean difference, standardized mean difference (SMD) and their use in meta-analysis: as simple as it gets](https://www.psychiatrist.com/JCP/article/Pages/mean-difference-standardized-mean-difference-smd-and-their-use-in-meta-analysis.aspx)
@@ -34,7 +34,7 @@ weight: 2
 15. [Internal, External, and Ecological Validity in Research Design, Conduct, and Evaluation](https://journals.sagepub.com/doi/10.4103/IJPSYM.IJPSYM_334_18)
 16. [How to write a good abstract for a scientific paper or conference presentation](https://journals.lww.com/indianjpsychiatry/Fulltext/2011/53020/How_to_write_a_good_abstract_for_a_scientific.19.aspx)
 
-### Foundation articles _ 2026
+### Foundation articles - 2026
 1. [A Student’s Guide to the Classification and Operationalization of Variables in the Conceptualization and Design of a Clinical Study: Part 1](https://journals.sagepub.com/doi/full/10.1177/0253717621994334)
 2. [A Student’s Guide to the Classification and Operationalization of Variables in the Conceptualization and Design of a Clinical Study: Part 2](https://journals.sagepub.com/doi/10.1177/0253717621996151)
 3. [Confounding by Indication, Confounding Variables, Covariates, and Independent Variables: Knowing What These Terms Mean and When to Use Which Term](https://journals.sagepub.com/doi/10.1177/02537176241227586)
@@ -42,4 +42,4 @@ weight: 2
 5. [Regression: Understanding What Covariates and Confounds Do in Adjusted Analyses](https://www.psychiatrist.com/jcp/regression-covariates-confounds-in-adjusted-analyses/)
 6. [Survival Analysis, Kaplan-Meier Curves, and Cox Regression: Basic Concepts](https://journals.sagepub.com/doi/10.1177/02537176231176986)
 
-Courtesy: Dr. Chittaranjan Andrade. This was shared over an email in e journal club that I am a member of
+Courtesy: Dr. Chittaranjan Andrade. This was shared over an email in an e-journal club that I am a member of

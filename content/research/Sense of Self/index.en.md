@@ -13,7 +13,7 @@ title: Sense of Self
 weight: 7
 ---
 
-> What turns an information processing living thing into something which experiences?
+> What turns an information-processing living thing into something which experiences?
 What is `this` entity having these experiences? Why is there always someone having 
 the experiences? Well, let us understand `The Architecture of the Experiencing Self`
 
@@ -34,26 +34,26 @@ the experiences? Well, let us understand `The Architecture of the Experiencing S
 What is it that makes you **you**? Our sense of owning our hand, initiating our 
 actions, the invisible bubble of space close to the body that feels like ours, 
 the sense that our **self** is located somewhere within our body even when we are
-in a sensory deprived chamber - these are not philosophical abstractions.
+in a sensory-deprived chamber - these are not philosophical abstractions.
 They are measurable, manipulable and mutated in certain neuro-psychiatric conditions and
 non-ordinary states of Consciousness.
 
 But that leaves a deeper question open. These components — ownership, agency, 
-peripersonal space etc. are the contents of self-experience. What is the container
+peripersonal space, etc. — are the contents of self-experience. What is the container
 that holds them? What is the underlying structure that makes something feel like
 experience at all, rather than just information processing?
 And what happens when you start removing the contents, one by one? How does it feel
 when stripped of thoughts, body-sense, time, space and ego? Where do we see these
-contents getting stripped off (neuro-psychiatric conditions!) and what about
-Disorders of Consciousness, Anaesthesia, non-ordinary states in certain
-mind-body practices.
+contents getting stripped away (neuro-psychiatric conditions!) and what about
+Disorders of Consciousness, Dreaming, Anaesthesia, and non-ordinary states in certain
+mind-body practices?
 
 > The Self as a Model, Not a Thing
 
 At times, we tend to assume there is something called the self somewhere in the
-brain (a little homunculus) the one who is having the experience. Well, that 
+brain (a little homunculus)—the one who is having the experience. Well, that 
 entity does not exist. What exists instead is a model — a phenomenal self-model
-(PSM as called by Prof Metzinger).
+(PSM as called by Prof. Metzinger).
 
 Here is the key idea. The living body (with the brain where the bulk of computation
 is concentrated) is a prediction machine. One of the things it models is itself 
@@ -71,7 +71,7 @@ self-model constructs, and you experience the end of that tunnel as the world/re
 
 This is not a depressing idea. It is a liberating one. It means the self is a process,
 not a substance. It means it is dynamic, plastic and crucially decomposable. 
-We can break it down and reconstruct in varying ways.
+We can break it down and reconstruct it in varying ways.
 
 The rubber hand illusion you have read about here is a beautiful demonstration of 
 this. Our brain updates the PSM to include a rubber hand when the sensory evidence
@@ -83,7 +83,7 @@ we use are essentially ways to poke and probe it.
 > The hero of the story - Experience
 
 Imagine you throw in dough at one end of a box and a weirdly shaped bread comes out
-from the other. If we do this 10000 times (varying shapes and sizes of dough) we
+from the other. If we do this 10,000 times (varying shapes and sizes of dough), we
 should be able to figure out the structure. Ah, wait. If we take experience, 
 what is the start point and end point? Is this the right mental model to think 
 about how experiences are generated with brain/body as the structure and 
@@ -91,17 +91,17 @@ experiences popping into our awareness? Where does it start? I am reminded
 of `turtles all the way` [story](https://en.wikipedia.org/wiki/Turtles_all_the_way_down).
 
 What are the structures that organise experience routinely — structures so habitual
-and so transparent that we can only see them when they begin to alter. 
-Think of it this way, we do not notice the walls of a room when we are inside it.
-But watch someone/something carefully remove one wall, then another and we start
+and so transparent that we can only see them when they begin to alter? 
+Think of it this way: we do not notice the walls of a room when we are inside it.
+But watch someone/something carefully remove one wall, then another, and we start
 to understand what the room actually was.
 
 No sense of ownership. No sense of agency. No peripersonal space to reach to. No
 inner narrative, no temporal flow, no boundary between self and other. 
 And yet — something is happening. Something is here. What remains when you strip
-PSM of all its content layers? The Minimal Phenomenal Experience project, arguably
+the PSM of all its content layers? The Minimal Phenomenal Experience project, arguably
 one of the most ambitious phenomenological endeavors in contemporary philosophy
-of mind is behind that quest **The Minimum Requirements for Experience**. 
+of mind, is behind that quest: **The Minimum Requirements for Experience**. 
 What is the simplest possible form of conscious experience? Not the richest, 
 not the most interesting — the barest. The irreducible floor.
 
@@ -115,8 +115,8 @@ being someone — the storyline of "I am Rahul and I am frantically typing this"
 And yet there is a thereness, a quality of presence without an object. 
 It is not unconsciousness. It is not dreamless sleep. It is worth studying.
 It could offer a lot of therapeutic value, reduce suffering
-and nudge humanity towards a culture of consciousness (Bewusstseinskultur).
-I assume to some extent avenge that itch which pushed our species to climb 
+and nudge humanity towards a culture of consciousness (Bewusstseinskultur),
+and I assume to some extent avenge that itch which pushed our species to climb 
 down that tree, get out of that cave, strike two stones against each other, 
 jump on the log of wood and stand on the toes and jump out of the international 
 space station staring into the void!
