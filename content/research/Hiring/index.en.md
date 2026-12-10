@@ -221,10 +221,7 @@ Thank you for considering me as a potential mentor. I look forward to the
 possibility of exploring the mysteries of consciousness with you!
 
 ### What will I work on with you?
-Slots are full until July 2027. `Sense of Self` research and [Network Physiology](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0142143)
-are going to be two topics I am focusing long term. Read Ego Tunnel book from 
-Thomas Metzinger for the former area of work and the network paper linked for 
-that line of work.
+Slots are full until July 2027.
 
 ### Formalities of the internship
 The internship application can be found [here](https://training.nimhans.ac.in/Training/index.jsp).
