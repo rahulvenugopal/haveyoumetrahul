@@ -75,7 +75,7 @@ from the other. If we do this 10,000 times (varying shapes and sizes of dough), 
 should be able to figure out the structure. Ah, wait. If we take experience, 
 what is the start point and end point? Is this the right mental model to think 
 about how experiences are generated with brain/body as the structure and 
-experiences popping into our awareness? Where does it start? I am reminded 
+experiences pooping into our awareness? Where does it start? I am reminded 
 of `turtles all the way` [story](https://en.wikipedia.org/wiki/Turtles_all_the_way_down).
 
 What are the structures that organise experience routinely — structures so habitual

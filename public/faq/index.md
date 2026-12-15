@@ -28,14 +28,11 @@ If you already have a programming background, get yourself familiarised with [MN
 > Show me some useful skills/questions I can prepare
 
 1. Basic data analysis skills
-2. Indexing, slicing and dicing. Pick up the third row, fifth to 128th column
-3. Data visualisation for time series, counts
-4. Plot and save in a loop
-5. Fetch specific files from a folder (say csv sheets) and access third row, fifth column and write that value to a new csv sheet
-6. Where is your github/lab/whatever page (just show me anything that demonstrates your competence) if you say you can code?
-7. Resume says *knows R*. Tell me 10 things about R.
-8. Tell me about your favorite research paper and why.
-9. Name three researchers in the domain of your interest.
-10. What do you want to study? How do we study that? If you receive `10` crore in funding, what will you do?
-11. If you are interviewing for a `Meditation research study`, understand the phenomenology, main papers in the field, previous papers published from the lab
-12. Pick any concept in Neuroscience and explain it to me for 5 minutes in `ELI5` format
+2. Data visualisation for time series, counts
+3. Plot and save in a loop
+4. Fetch specific files from a folder (say csv sheets) and access third row, fifth column and write that value to a new csv sheet
+5. Where is your github/lab/whatever page (just show me anything that demonstrates your competence) if you say you can code?
+6. Resume says *knows R*. Tell me 10 things about R.
+7. Tell me about your favorite research paper and why.
+8. Name three researchers in the domain of your interest.
+9. What do you want to study? How do we study that? If you receive `10` crore in funding, what will you do?

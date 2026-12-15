@@ -16,7 +16,7 @@ weight: 7
 Thank you for reaching out to me. As a ~~freshly minted~~ scientist and a long-term
 resident at the **Centre for Consciousness Studies, NIMHANS**, my five-year goal
 (2026-2030) is to establish a new research niche focused on the **Sense of Self**.
-Simultaneously, I aim to mentor and upskill the members and contribute
+Simultaneously, I aim to mentor and up skill the members and contribute
 meaningfully to all the great projects happening at our centre.
 I picked this workplace because of the work ethic and culture passed down
 by my mentors: a lab environment that is scientifically rigorous yet positive,
@@ -24,7 +24,7 @@ free, engaging, challenging, and rewarding.
 
 ### Science is a Team Sport
 Science is a collaborative (not a competitive) event; we should celebrate 
-each other's successes, help each other through challenges and believe that
+each others successes, help each other through challenges and believe that
 the best ideas emerge when we share our knowledge freely. We support our lab
 mates, helping them out when they need it and letting them vent when they 
 need to. I am a staunch advocate for Collective Open Source science.
@@ -85,7 +85,7 @@ We work hard, but we also value a life outside the lab. Taking time for your
 mental and physical health is important. Burnout is not a badge of honor.
 If you are struggling, please tell me. I want you to be productive and healthy.
 The number of hours spent warming the lab chair is not a metric of good science (many 
-believe and practise such an arcane cult). Having said that, do not take things
+believe and practice such an arcane cult). Having said that, do not take things
 for granted. 
 
 ### My expectations
@@ -198,11 +198,11 @@ Please don't wear pajamas or sweatpants.
 
 > Personally, I am fine with those choices. But, the workplace has some policies!
 
-If this guide resonates with you, and you are excited by the research we do,
+If this guide resonates with you, and you are excited by the research I do,
 I would love to hear from you. Please send me an email with:
 
 1. Your CV (2 pages maximum). 
-2. 500 words on what you seek from the internship (is it a skill, EEG analysis, or ...?)
+2. 500 words on what you seek from the internship (is it a skill, topic, or ...?)
 3. A description of a past project (academic, personal, or professional) that 
 you are proud of and what you learned from it.
 4. What skill sets do you bring with you? 
@@ -213,9 +213,9 @@ and having written a blog on this, Having taken a course on something, etc.
 Do you have any other commitments (say online classes, some interim presentations, etc.) 
 during the internship period?
 
-The point is, I do not know you and there are 5 other applications from people 
-like you. Unfortunately, I can take only a handful. Make your case, show me 
-something tangible (a GitHub repo if you can code) apart from a CV statement.
+The point is, I do not know you and there are 5 other applicants like you. 
+Unfortunately, I can take only a handful. Make your case, show me 
+something tangible (a GitHub repo) apart from a CV statement.
 
 Thank you for considering me as a potential mentor. I look forward to the
 possibility of exploring the mysteries of consciousness with you!
