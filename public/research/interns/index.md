@@ -229,3 +229,66 @@ assessment, backed by a robust publication record.
 <div style="clear: both;"></div>
 
 ---
+
+<img src="priyanka.jpg" style="float: left; height: 100px; border-radius: 50%; margin-right: 20px; margin-bottom: 10px;">
+
+##### [Priyanka Tarai](https://www.linkedin.com/in/priyanka-tarai-84b084240) `2026` Masters in Cognitive Sciences at Indian Institute of Technology Delhi `Omnivisor`
+
+Coming from a psychology background and then studying cognitive sciences at IITD 
+already made me intrigued how the mind and brain are such constructors of our reality.
+I did my bachelor's from university of Delhi and now my Masters in IIT Delhi with a
+lot of interest in neurodevelopmental disorders and the Neurophysiology of it and
+CCS gave me a lot of space to think and learn about it. 
+
+She says, this was a very fun and amazing experience great exposure and learning.
+
+*Eyetracking and building a no report paradigm to capture perceptual switches*
+
+<div style="clear: both;"></div>
+
+---
+
+<img src="abhishek.jpg" style="float: left; height: 100px; border-radius: 50%; margin-right: 20px; margin-bottom: 10px;">
+
+##### [V S Abhishek](https://www.linkedin.com/in/v-s-abhishek-410268299/) `2026` BS-MS Physics at IISER Mohali `Omnivisor`
+
+I'm a physicist. To me, there are no boundaries between sciences. 
+My adventures so far have taken me through barred galaxy dynamics and light propagation
+around black holes, exoplanet formation, solar burst classification, quantum 
+materials, and algorithms for simulating strongly correlated electronic systems. 
+I love working with theories, conducting experiments, and writing code. 
+My entire scientific philosophy is: If science were a terminal, I'd probably be
+triggering the "^[[200~" from all the fields, and somehow make it work. 
+
+Quoting Abhishek, Rahul sir is genuinely one of the sweetest people I have ever 
+come across. If you're here lurking around to get an idea of what his mentees think
+of him, let me assure you, you're in the safest hands. Sir never hesitates to teach
+us even the most basic concepts, and what's even more beautiful is that he never
+makes anyone feel small for not knowing something. Bro, we need more people like him. 
+
+*Manifold based approach on psychedelic dataset (Psiconnect)*
+
+<div style="clear: both;"></div>
+
+---
+
+
+<img src="aswin.jpg" style="float: left; height: 100px; border-radius: 50%; margin-right: 20px; margin-bottom: 10px;">
+
+##### [Aswin Tony Joseph](https://www.linkedin.com/in/aswin-tony-joseph-0872aa16b/) `2026` Curtently MBBS student at Govt Medical College, Trivandrum  `Omnivisor`
+
+I am passionate about translational clinical research at the intersection of neurology
+and computational neuroscience. Previously, I developed computer vision models 
+(OpenCV) to predict infant cerebral palsy from movement patterns and conducted 
+some epidomolegical studies on autism and late-preterm infants at CDC Trivandrum.
+As a side hustle, I enjoy building medical-AI tools. I developed PediaScribe,
+an automated pediatric clinical history-taking app, and founded OneTMC, a 
+student-led digital platform for my medical college. I actively participate in
+hackathons and researchathons, exploring the convergence of medicine, signal 
+processing, and human neuroscience. 
+
+*Aswin replicated the lab’s HRV analysis pipeline on open-source datasets digging into its methodological nuances and translational value in clinical medicine*
+
+<div style="clear: both;"></div>
+
+---
