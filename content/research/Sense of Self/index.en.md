@@ -48,7 +48,7 @@ contents getting stripped away (neuro-psychiatric conditions!) and what about
 Disorders of Consciousness, Dreaming, Anaesthesia, and non-ordinary states in certain
 mind-body practices?
 
-> The Self as a Model, Not a Thing
+> The Self as a Model, not a Thing
 
 At times, we tend to assume there is something called the self somewhere in the
 brain (a little homunculus)—the one who is having the experience. Well, that 
@@ -118,8 +118,8 @@ It could offer a lot of therapeutic value, reduce suffering
 and nudge humanity towards a culture of consciousness (Bewusstseinskultur),
 and I assume to some extent avenge that itch which pushed our species to climb 
 down that tree, get out of that cave, strike two stones against each other, 
-jump on the log of wood and stand on the toes and jump out of the international 
-space station staring into the void!
+jump on the log of wood and stand on the toes, chart an expedition and jump out
+of the international space station staring into the void!
 
 The most profound thing about this topic of research for me is what it 
 implies about the relationship between selfhood and awareness. 

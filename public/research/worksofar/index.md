@@ -169,18 +169,21 @@ to Python and integrated the timing markers with the LiveAmp EEG setup.
 How do sleep stages modulate these HEPs? What is the literature so far in this
 topic? We did a short literature survey (Manasa and Chinmayi) on this 
 and just started looking at HEP in various stages of sleep and across varying
-heart rates as well. Gargi is working on this.
+heart rates as well. Gargi is working on this for her dissertation.
 
 5) This [work](https://www.biorxiv.org/content/10.64898/2026.08.07.743470v1) is cool
 and Delna has picked this up. Delna and Abhishek are applying brain criticality,
 complexity and manifold frameworks to the `PsiConnect` dataset.
 
-6) Priyanka and Srijani have started `No Report` eye tracking experiments on
-`Necker Cube`. Can we track track the perceptual flips just from pupil diameter
-time series and/or microsaccades or gaze shifts?
+6) Priyanka and Srijani created a `Necker Cube` eye tracking experiments synced with 
+Tobii eye tarcker. They explored the dwell times and symmetry of perceptual shifts,
+possibility of predicting the perceptual switches from pupil diameter and gaze data.
+It was fun to try out various quality check aspects wrt eye tracking. Gaze errors,
+influence of blinking on perceptual shifts, tracker going out of bounding box etc.
 
-7) With Nishal from Neurology, we are asking if neurorehabilitation (BCI-based) sessions 
-can be improved by a boosted session with HD-tACS, using Motor Imagery-based protocols in 
-people with stroke.
+7) With Nishal (PhD Scholar, Neurology, NIMHANS), we are asking if 
+neurorehabilitation (BCI-based) sessions can be improved by a boosted session with
+HD-tACS, using Motor Imagery-based protocols in people with stroke.
 
-2027 onwards, the research works would have more on "Sense of Self".
+8) Harsh and Atharva are buiding immerse environments (Forest, Trains and Sea) 
+in Unity and incorporating HTV Vive's eye tracker for virtual reality experiments.

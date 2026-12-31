@@ -148,14 +148,14 @@ from me as your mentor. I make the following promises to you:
 	- I Will Be Available. I will have regular one-on-one meetings with you
 	(twice a week). My door will be open for questions, discussions, and 
 	brainstorming.
-	- You don't have to knock unless there is another person in the room or I am
-	in a meeting. But if something is urgent, knock thrice and I will get back to
-	you at the earliest.
 	- I will actively look for opportunities to help you grow, like presenting 
 	at conferences, applying for fellowships, learning new skills and expanding
 	your professional network. I will help you prepare for the next step of your
 	career, whether it is an academic one or outside of academia (including goat 
 	farming).
+	- Having said that, do not assume that these offers are guaranteed. If your 
+	performance is poor, I can't give you an honest recommendation letter. I would rather 
+	skip an LoR than giving a poor rating (honest)
 
 ### Respect, Safety, and Inclusion
 Our workplace must be an environment free of harassment and discrimination.
@@ -167,16 +167,15 @@ please tell me immediately. If your concern is with me, please reach out to
 Dr. Arun or Dr. Ravindra.
 
 ### Scientific Integrity
-We do this honestly. It is never okay to plagiarize, tamper with data, make up
-data, omit data, or fudge results in any way. 
-Science is about finding out the truth, and null results and unexpected 
-results are still important. Research misconduct is a disservice to the field 
-and risks your entire career. Don't do it.
+We do this honestly. It is never okay (a crime of higher order) to plagiarize, 
+tamper with data, make up data, omit data, or fudge results in any way. 
+Science is about generating knowledge and null results are expected. 
+Research misconduct is a disservice to the field and risks your entire career. Don't do it.
 
 ### Authorship: We will follow [CRediT](https://www.elsevier.com/en-in/researcher/author/policies-and-guidelines/credit-author-statement) 
 At the start of a project, we will discuss and come to an agreement which is
 documented via an email. Starting work on a topic does not guarantee
-authorship! 
+authorship! I am not a huge fan of paper as an outcome. It is a logbook of what we did.
 
 ### Privacy (Photos & Videos): Please get explicit consent from lab members 
 before taking their photo and get consent again before posting on social media.
@@ -190,10 +189,10 @@ and a reading list.
 - Lab Meetings: We have a weekly centre meeting on Mondays (3 PM IST),
 seminars on Fridays (9 AM IST) and Journal Clubs on Saturdays (9 AM IST).
 These are opportunities to listen to broader neuroscience topics and are mandatory
-to attend. 
+to attend.
 - Sick Days: If you are sick, please stay home and take care of yourself. 
 Reschedule meetings and notify participants as soon as you can.
-- Dress Code: The dress code is casual (jeans are fine), but not too casual.
+- Dress Code: The dress code is formal (jeans are fine), but not too casual.
 Please don't wear pajamas or sweatpants.
 
 > Personally, I am fine with those choices. But, the workplace has some policies!
@@ -202,18 +201,15 @@ If this guide resonates with you, and you are excited by the research I do,
 I would love to hear from you. Please send me an email with:
 
 1. Your CV (2 pages maximum). 
-2. 500 words on what you seek from the internship (is it a skill, topic, or ...?)
-3. A description of a past project (academic, personal, or professional) that 
+2. A description of a past project (academic, personal, or professional) that 
 you are proud of and what you learned from it.
-4. What skill sets do you bring with you? 
-For example: Programming in Python/MATLAB/R, Inferential statistics, 
-Previous work with EEG, Having spent time reviewing some papers on working memory 
-and having written a blog on this, Having taken a course on something, etc.
-5. Start date and end date of the internship. 
+3. What skill sets do you bring with you? 
+For example: Programming in Python/R, Inferential statistics, data viz
+4. Start date and end date of the internship. 
 Do you have any other commitments (say online classes, some interim presentations, etc.) 
 during the internship period?
 
-The point is, I do not know you and there are 5 other applicants like you. 
+The point is, I do not know you and there are 7 other applicants like you. 
 Unfortunately, I can take only a handful. Make your case, show me 
 something tangible (a GitHub repo) apart from a CV statement.
 
@@ -225,6 +221,5 @@ Slots are full until July 2027.
 
 ### Formalities of the internship
 The internship application can be found [here](https://training.nimhans.ac.in/Training/index.jsp).
-There is a fee charged by NIMHANS. You may find the details on the previous page. Make sure you apply
-well in advance so that the start date can be aligned better. Only apply for an
+There is a fee charged by NIMHANS. You may find the details on the previous page. Only apply for an
 internship once you clear our selection process.

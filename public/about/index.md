@@ -11,8 +11,8 @@ Recently, I have developed an interest in physical fitness. I am
 fortunate to be in a position where what I do every day is what I love!
 
 I am establishing a research niche around **Sense of Self**, exploring how
-it emerges with a rich phenomenology (take dreaming for example) and how it alters
-in various conditions such as Schizophrenia, Autism, Depression, certain advanced 
+it emerges with a rich phenomenology (take dreaming hapening to `you` for example)
+and how it is altered in various conditions such as Schizophrenia, Autism, Depression, certain advanced 
 meditative states in tantric traditions, perceptual phenomena seen in some 
 neurological conditions (hemineglect to Cotard's). This work integrates
 fundamental neuroscience, psychiatry, neurology, technology, and contemplative
@@ -30,8 +30,7 @@ replicating some fundamental findings and concepts.
 Ah, I love teaching. I teach core fundamentals that I believe can have meaningful impact across
 lab members and contribute to broader upskilling beyond academia. I taught 
 [this](https://rahulvenugopal.github.io/LinearModelsTut/) and am teaching
-[this](https://rahulvenugopal.github.io/EEGOdyssey/) now. Will be starting a reading 
-course on consciousness.
+[this](https://rahulvenugopal.github.io/EEGOdyssey/) now.
 
 I care deeply about how science is conducted and loathe the obsession with
 impact factors and pseudo-prestige in academia. I believe and practice flat hierarchies,
