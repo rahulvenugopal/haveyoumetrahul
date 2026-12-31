@@ -9,10 +9,13 @@ images: []
 lightgallery: true
 resources:
 tags:
-title: Plans for 2027
+title: Research plans for 2027
 weight: 7
 ---
 
-> What turns an information-processing living thing into something which experiences?
-What is `this` entity having these experiences? Why is there always someone having 
-the experiences? Well, let us understand `The Architecture of the Experiencing Self`
+1. Self referential process and peripersonal space
+
+
+2. Replicate classic findings in social cognition-language studies using eye tracking
+
+3. Biosignals based models
