@@ -11,6 +11,7 @@ copyright: ''
 enableRobotsTXT: yes
 enableGitInfo: yes
 enableEmoji: yes
+buildFuture: yes
 ignoreErrors:
   - error-remote-getjson
   - error-missing-instagram-accesstoken

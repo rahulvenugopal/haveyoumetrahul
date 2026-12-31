@@ -4,7 +4,7 @@
         <link>https://rahulvenugopal.github.io/haveyoumetrahul/categories/career/</link>
         <description>Career - Category - Know Thyself</description>
         <generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>rhlvenugopal@gmail.com (xxxx)</managingEditor>
-            <webMaster>rhlvenugopal@gmail.com (xxxx)</webMaster><copyright>This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.</copyright><lastBuildDate>Sun, 06 Sep 2026 21:57:40 &#43;0800</lastBuildDate><atom:link href="https://rahulvenugopal.github.io/haveyoumetrahul/categories/career/" rel="self" type="application/rss+xml" /><item>
+            <webMaster>rhlvenugopal@gmail.com (xxxx)</webMaster><copyright>This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.</copyright><lastBuildDate>Fri, 01 Jan 2027 21:57:40 &#43;0800</lastBuildDate><atom:link href="https://rahulvenugopal.github.io/haveyoumetrahul/categories/career/" rel="self" type="application/rss+xml" /><item>
     <title>What is the procedure for getting a PhD in NIMHANS? Part 1</title>
     <link>https://rahulvenugopal.github.io/haveyoumetrahul/blog/career/procedure-for-phd-1/</link>
     <pubDate>Wed, 01 Jan 2020 21:57:40 &#43;0800</pubDate>
@@ -62,6 +62,17 @@ Neurosciences students are assigned monthly rotations across different departmen
 During this time, doctoral students rotate through various labs. They attend one seminar and one journal club each week, and are welcome to join the additional teaching sessions held for MPhil students. Each professor typically teaches two or three sessions in their area of expertise.]]></description>
 </item>
 <item>
+    <title>Research plans for 2027</title>
+    <link>https://rahulvenugopal.github.io/haveyoumetrahul/research/2027/</link>
+    <pubDate>Fri, 01 Jan 2027 21:57:40 &#43;0800</pubDate>
+    <author>Rahul</author>
+    <guid>https://rahulvenugopal.github.io/haveyoumetrahul/research/2027/</guid>
+    <description><![CDATA[Self-Referential Processing and Peripersonal Space Self-referential processing in sleep and meditation
+An upcoming project will study self-referential processing during sleep and immediately post a meditation session by presenting participants&rsquo; own names versus other names and examining the resulting neural patterns across both EEG and fMRI.
+Multimodal hardware setup for peripersonal space
+Another line of work focuses on building a multimodal experimental hardware setup that delivers auditory tones and haptic stimulation while recording button-press responses to study peripersonal space.]]></description>
+</item>
+<item>
     <title>Sense of Self</title>
     <link>https://rahulvenugopal.github.io/haveyoumetrahul/research/sense-of-self/</link>
     <pubDate>Sun, 06 Sep 2026 21:57:40 &#43;0800</pubDate>
@@ -86,15 +97,6 @@ What is it that makes you you? Our sense of owning our hand, initiating our acti
     <guid>https://rahulvenugopal.github.io/haveyoumetrahul/research/interns/</guid>
     <description><![CDATA[Below are the brave souls (past and present) who have undergone the Wax On, Wax Off journey with me. Each of them has not only mastered the science but also survived my Jack of all, Master of None approach to supervision - a path that involves a heavy dose of rigorous discussion and the occasional hour-long tangential journey through science, life, and stories.
 You should reach out and talk to my mentees to get a first-person perspective of my mentoring style, pluses and minuses.]]></description>
-</item>
-<item>
-    <title>Whirlwind tour of my research work</title>
-    <link>https://rahulvenugopal.github.io/haveyoumetrahul/research/worksofar/</link>
-    <pubDate>Sun, 14 Jun 2026 21:57:40 &#43;0800</pubDate>
-    <author>Rahul</author>
-    <guid>https://rahulvenugopal.github.io/haveyoumetrahul/research/worksofar/</guid>
-    <description><![CDATA[From Circuits to Consciousness Welcome to my journey so far from the world of electronics and communication engineering to Consciousness research.
-I began my career designing logic on circuit boards, only to realise the most complex operating system runs on wetware where there is no clear demarcation of the data, hardware and software. I traded silicon for synapses, and today, as a Cognitive Scientist at the Centre for Consciousness Studies (NIMHANS), my work revolves around multiple states (non ordinary as well) of Consciousness across illness and wellness in waking, sleeping, tasking, meditating and dreaming humans.]]></description>
 </item>
 </channel>
 </rss>
