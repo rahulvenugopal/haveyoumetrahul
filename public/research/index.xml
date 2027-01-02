@@ -9,15 +9,15 @@
     <managingEditor>rhlvenugopal@gmail.com (xxxx)</managingEditor>
     <webMaster>rhlvenugopal@gmail.com (xxxx)</webMaster>
     <copyright>This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.</copyright>
-    <lastBuildDate>Fri, 01 Jan 2027 21:57:40 +0800</lastBuildDate><atom:link href="https://rahulvenugopal.github.io/haveyoumetrahul/research/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 01 Jan 2027 14:06:47 +0530</lastBuildDate><atom:link href="https://rahulvenugopal.github.io/haveyoumetrahul/research/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Research plans for 2027</title>
-      <link>https://rahulvenugopal.github.io/haveyoumetrahul/research/2027/</link>
-      <pubDate>Fri, 01 Jan 2027 21:57:40 +0800</pubDate>
+      <link>https://rahulvenugopal.github.io/haveyoumetrahul/research/2027/researchplans/</link>
+      <pubDate>Fri, 01 Jan 2027 02:57:40 +0800</pubDate>
       <author>rhlvenugopal@gmail.com (xxxx)</author>
-      <guid>https://rahulvenugopal.github.io/haveyoumetrahul/research/2027/</guid>
+      <guid>https://rahulvenugopal.github.io/haveyoumetrahul/research/2027/researchplans/</guid>
       <description>Self-Referential Processing and Peripersonal Space Self-referential processing in sleep and meditation
-An upcoming project will study self-referential processing during sleep and immediately post a meditation session by presenting participants&amp;rsquo; own names versus other names and examining the resulting neural patterns across both EEG and fMRI.
+An upcoming project will study self-referential processing during sleep and immediately post meditation session by presenting participants&amp;rsquo; own names versus other names and examining the resulting neural patterns across both EEG and fMRI.
 Multimodal hardware setup for peripersonal space
 Another line of work focuses on building a multimodal experimental hardware setup that delivers auditory tones and haptic stimulation while recording button-press responses to study peripersonal space.</description>
     </item>
@@ -78,6 +78,15 @@ I began my career designing logic on circuit boards, only to realise the most co
       <guid>https://rahulvenugopal.github.io/haveyoumetrahul/research/books/</guid>
       <description>The Antipodes of the Mind - Charting the Phenomenology of the Ayahuasca ExperienceEarly chapters exploring the psychological, chemical, and cultural foundations of the Ayahuasca experience. In these opening chapters, the author approaches Ayahuasca not just as an exotic cultural artifact, but as a serious subject for cognitive psychology.
 The Personal Encounter &amp;amp; Psychological Riddles The author initially felt that seeing specific animals like snakes and jaguars seemed too specific to define cognitive universals.</description>
+    </item>
+    
+    <item>
+      <title>Embodied Cognition: Study plan</title>
+      <link>https://rahulvenugopal.github.io/haveyoumetrahul/research/2027/embodiment_reading/</link>
+      <pubDate>Fri, 01 Jan 2027 14:06:47 +0530</pubDate>
+      <author>rhlvenugopal@gmail.com (xxxx)</author>
+      <guid>https://rahulvenugopal.github.io/haveyoumetrahul/research/2027/embodiment_reading/</guid>
+      <description>Running Framework Comparison Table Framework What counts as the body? Needs internal representations? Constitution vs. causal influence What result would count against it? Embodied (general / 4E map) Embedded / Situated Extended Mind (Clark &amp;amp; Chalmers) Sensorimotor Enactivism (O&amp;rsquo;Regan &amp;amp; Noë) Autopoietic Enactivism (Varela, Thompson, Di Paolo) Radical Enactivism / Ecological (Chemero, Hutto &amp;amp; Myin) Grounded Cognition (Barsalou, Gallese &amp;amp; Lakoff) Grounding by Interaction (Mahon &amp;amp; Caramazza) Interoceptive Predictive Processing (Clark, Seth, Tsakiris) Phase 1 (Jan 1–16): Foundations and the Map Goal: Separate embodied, embedded, extended, enactive, and grounded cognition, and distinguish causal dependence from constitutive claims.</description>
     </item>
     
   </channel>

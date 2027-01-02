@@ -1,17 +1,5 @@
----
-author: Rahul
-authorLink: https://rahulvenugopal.github.io/haveyoumetrahul/
-categories: ["Career"]
-date: "2027-01-01T21:57:40+08:00"
-description: 
-draft: false
-images: []
-lightgallery: true
-resources:
-tags:
-title: Research plans for 2027
-weight: 7
----
+# Research plans for 2027
+
 
 ### Self-Referential Processing and Peripersonal Space
 
@@ -36,4 +24,10 @@ weight: 7
 5. **Cognitive brain age**
 
    Extending our EEG-based brain age index work to predict cognitive scores from neural signals.
+   
+6. **Boosted stroke recovery**
+
+   Can we use transcranial alernating current stimulation to enhance the BCI motor imagery based 
+   neuro-rehabilitation people with stroke.
+
 
